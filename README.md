@@ -16,7 +16,7 @@ Use the `claude-plugin/` directory as the plugin root.
 Example:
 
 ```bash
-git clone https://github.com/uem6uns/fuckyeah.git
+git clone https://github.com/nrtvai/fuckyeah.git
 cd fuckyeah
 cc --plugin-dir ./claude-plugin
 ```
