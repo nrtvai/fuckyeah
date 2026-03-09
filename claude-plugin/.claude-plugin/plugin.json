@@ -1,0 +1,11 @@
+{
+  "name": "fuck-yeah",
+  "version": "0.1.0",
+  "description": "Tiny Claude Code plugin that prints FUCK YEAH as ASCII art.",
+  "author": {
+    "name": "uem6uns",
+    "email": "uem6uns@gmail.com"
+  },
+  "repository": "https://github.com/uem6uns/fuckyeah",
+  "license": "MIT"
+}
