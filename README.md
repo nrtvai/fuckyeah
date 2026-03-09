@@ -4,6 +4,26 @@ Tiny Claude Code plugin and Codex skill that prints FUCK YEAH as ASCII art.
 
 The ASCII art in this repo was generated with TAAG (Text to ASCII Art Generator) by patorjk.com: https://patorjk.com/software/taag/
 
+```text
+ /$$$$$$$$ /$$   /$$  /$$$$$$  /$$   /$$
+| $$_____/| $$  | $$ /$$__  $$| $$  /$$/
+| $$      | $$  | $$| $$  \__/| $$ /$$/
+| $$$$$   | $$  | $$| $$      | $$$$$/
+| $$__/   | $$  | $$| $$      | $$  $$
+| $$      | $$  | $$| $$    $$| $$\  $$
+| $$      |  $$$$$$/|  $$$$$$/| $$ \  $$
+|__/       \______/  \______/ |__/  \__/
+
+ /$$     /$$ /$$$$$$$$  /$$$$$$  /$$   /$$
+|  $$   /$$/| $$_____/ /$$__  $$| $$  | $$
+ \  $$ /$$/ | $$      | $$  \ $$| $$  | $$
+  \  $$$$/  | $$$$$   | $$$$$$$$| $$$$$$$$
+   \  $$/   | $$__/   | $$__  $$| $$__  $$
+    | $$    | $$      | $$  | $$| $$  | $$
+    | $$    | $$$$$$$$| $$  | $$| $$  | $$
+    |__/    |________/|__/  |__/|__/  |__/
+```
+
 ## What's In This Repo
 
 - `claude-plugin/`: a minimal Claude Code plugin
